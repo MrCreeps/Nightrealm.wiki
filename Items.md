@@ -8,3 +8,4 @@ Acid Spit
 Slitherscale
 Hallowbone Helmet
 Hallowbone Helmet
+Hallowbone Helmet
