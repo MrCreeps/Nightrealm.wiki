@@ -3,6 +3,6 @@ Enter the Nightrealm, a dark dimension, only lit with the bioluminescence of its
 [Blocks](https://github.com/MrCreeps/Nightrealm/wiki/Blocks) <br>
 [Items](https://github.com/MrCreeps/Nightrealm/wiki/Items) <br>
 [Tools and Weapons](https://github.com/MrCreeps/Nightrealm/wiki/Tools-and-Weapons) <br>
-[Armor](temp) <br>
-[Entities](temp) <br>
+[Armor](https://github.com/MrCreeps/Nightrealm/wiki/Armor) <br>
+[Entities](https://github.com/MrCreeps/Nightrealm/wiki/Entities) <br>
 [Biomes](temp) <br>
