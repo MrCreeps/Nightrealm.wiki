@@ -1,7 +1,7 @@
 Cinnabar Ore
 
 Notes:  
-Basic stone block in the Nightrealm dimension.  
+Max Height - 99  
 
 Hardness - 4  
 Resistance - 4  
