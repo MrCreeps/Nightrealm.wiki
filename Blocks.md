@@ -5,8 +5,8 @@ List of all blocks in the mod as of 0.0.3 Dev Build.
 * [Darkstone](Darkstone)
 * [Hallowbone Log](Hallowbone-Log)
 * [Hallowbone Leaves](Hallowbone-Leaves)
-* Cinnabar Ore
-* Cobalt Ore
-* Promethium Ore
+* [Cinnabar Ore](Cinnabar-Ore)
+* [Cobalt Ore](Cobalt-Ore)
+* [Promethium Ore](Promethium-Ore)
 * Hallowbone Planks
 * Dark Workbench
